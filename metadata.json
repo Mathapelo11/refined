@@ -1,0 +1,7 @@
+{
+  "name": "MuseAI Creative Writing",
+  "description": "A minimalistic, glassmorphic creative writing assistant that generates stories and accompanying visuals based on themes and user context.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
